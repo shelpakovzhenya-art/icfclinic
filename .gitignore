@@ -1,0 +1,4 @@
+rendered-docx-check/
+*.tmp
+*.log
+*.err

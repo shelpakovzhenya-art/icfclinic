@@ -1,0 +1,26 @@
+User-agent: *
+Disallow: /manager/
+Disallow: /assets/components/
+Disallow: /assets/modclassvar/
+Disallow: /assets/static/
+Disallow: /core/
+Disallow: /mgr/
+Disallow: /connectors/
+Disallow: /*index.php
+Disallow: /patients/$
+Disallow: /*?
+
+User-agent: Yandex
+Disallow: /manager/
+Disallow: /assets/components/
+Disallow: /assets/modclassvar/
+Disallow: /assets/static/
+Disallow: /core/
+Disallow: /mgr/
+Disallow: /connectors/
+Disallow: /*index.php
+Disallow: /patients/$
+Disallow: /*?
+Crawl-delay: 3
+
+Sitemap: https://icfclinic.ru/sitemap.xml
